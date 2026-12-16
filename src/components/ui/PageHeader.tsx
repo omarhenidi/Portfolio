@@ -22,10 +22,10 @@ export default function PageHeader({
     <header className={`w-full ${className}`}>
       <div className="mb-stack-sm flex items-center gap-stack-md">
         <span
-          className="section-accent-line hidden h-px w-12 shrink-0 bg-primary-container md:block"
+          className="section-accent-line hidden h-px w-14 shrink-0 bg-gradient-to-r from-primary-container to-transparent md:block"
           aria-hidden="true"
         />
-        <span className="font-ui text-ui-label uppercase tracking-[0.3em] text-primary">
+        <span className="font-ui text-ui-label uppercase tracking-[0.32em] text-primary">
           {eyebrow}
         </span>
       </div>

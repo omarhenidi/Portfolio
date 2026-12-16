@@ -1,9 +1,11 @@
 import {
   ArrowRight,
   ArrowUpRight,
+  CheckCircle2,
   ChevronDown,
   Cpu,
   ExternalLink,
+  Mail,
   Menu,
   Network,
   X,
@@ -19,6 +21,8 @@ const icons = {
   hub: Network,
   memory: Cpu,
   menu: Menu,
+  check_circle: CheckCircle2,
+  mail: Mail,
 } as const satisfies Record<string, LucideIcon>;
 
 export type IconName = keyof typeof icons;

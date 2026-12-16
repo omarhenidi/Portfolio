@@ -22,7 +22,7 @@ export default function CustomCursor() {
       }
     };
 
-    const interactiveSelector = "a, button, .bento-card, .project-card, .interactive";
+    const interactiveSelector = "a, button, .bento-card, .interactive";
 
     const onPointerOver = (e: MouseEvent) => {
       const target = e.target;

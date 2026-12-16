@@ -30,14 +30,14 @@ export default function Navigation({ onMenuOpen }: NavigationProps) {
   const headerSurfaceClass =
     isHome && !scrolled
       ? "border-transparent bg-transparent"
-      : "border-outline-variant bg-background/80 backdrop-blur-md supports-[backdrop-filter]:bg-background/70";
+      : "border-outline-variant/60 bg-background/75 backdrop-blur-xl supports-[backdrop-filter]:bg-background/65";
 
   return (
     <header
       className={`fixed top-0 z-50 w-full border-b transition-[background-color,border-color,backdrop-filter] duration-300 ${headerSurfaceClass}`}
     >
       <nav
-        className="mx-auto grid h-16 max-w-[1600px] grid-cols-[1fr_auto] items-center px-6 md:h-[72px] md:grid-cols-[1fr_auto_1fr] md:px-margin-desktop"
+        className="mx-auto grid h-16 max-w-[1600px] grid-cols-[1fr_auto] items-center px-6 pt-[env(safe-area-inset-top)] md:h-[72px] md:grid-cols-[1fr_auto_1fr] md:px-margin-desktop"
         aria-label="Main navigation"
       >
         <BrandMark className="justify-self-start" />
@@ -67,7 +67,7 @@ export default function Navigation({ onMenuOpen }: NavigationProps) {
             href="/contact"
             className="gradient-button whitespace-nowrap px-4 py-2 font-ui text-[12px] uppercase tracking-widest text-on-primary transition-all duration-300 hover:opacity-90 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary-container sm:px-5 sm:py-2.5 sm:text-ui-label md:px-6 md:py-3"
           >
-            Let&apos;s Talk
+            Connect
           </Link>
           <button
             type="button"

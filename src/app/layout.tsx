@@ -1,4 +1,4 @@
-import type { Metadata } from "next";
+import type { Metadata, Viewport } from "next";
 import "./globals.css";
 import { inter, jetbrainsMono, playfair, spaceGrotesk } from "@/lib/fonts";
 import GoogleAnalytics from "@/components/analytics/GoogleAnalytics";
@@ -16,6 +16,13 @@ import {
 } from "@/lib/seo";
 
 const googleSiteVerification = process.env.NEXT_PUBLIC_GOOGLE_SITE_VERIFICATION?.trim();
+
+export const viewport: Viewport = {
+  width: "device-width",
+  initialScale: 1,
+  viewportFit: "cover",
+  themeColor: "#0f1418",
+};
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),

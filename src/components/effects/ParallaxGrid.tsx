@@ -40,7 +40,7 @@ export default function ParallaxGrid() {
   }, []);
 
   return (
-    <div className="absolute inset-0 z-0 opacity-[0.22]">
+    <div className="pointer-events-none absolute inset-0 z-0 hidden opacity-[0.22] md:block" aria-hidden="true">
       <div
         ref={gridRef}
         className="parallax-grid absolute inset-0 -top-1/2 scale-150 transition-transform duration-1000 ease-out"

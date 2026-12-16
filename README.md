@@ -1,6 +1,6 @@
 # Omar Henidi Portfolio
 
-Production portfolio for **Omar Henidi — عمر هنيدي**, Technical Director & Full Stack Engineer.
+Personal site for **Omar Henidi — عمر هنيدي**, CEO & Founder of Inovara, Co-Founder of Oraixen, and entrepreneur.
 
 ## Stack
 
@@ -26,6 +26,7 @@ Set values in `.env` before building for production.
 | `NEXT_PUBLIC_SITE_URL` | Yes | Production URL, e.g. `https://omarhenidi.com` |
 | `NEXT_PUBLIC_GA_MEASUREMENT_ID` | No | Google Analytics ID (leave empty to disable) |
 | `NEXT_PUBLIC_GOOGLE_SITE_VERIFICATION` | No | Google Search Console verification code |
+| `NEXT_PUBLIC_CONTACTS_API_URL` | No | Contact form API (defaults to Inovara contacts endpoint) |
 
 ## Production deploy
 
@@ -37,9 +38,9 @@ Upload the entire **`out/`** folder to your web server (cPanel, nginx, Apache, e
 
 - Entry point: `out/index.html`
 - Sitemap: `out/sitemap.xml`
-- Apache: `.htaccess` is copied into `out/` automatically
+- Apache: `public/.htaccess` is included in `out/` on export
 
-The contact form opens the visitor's email app via `mailto:`.
+The contact form posts to the Inovara contacts API (`NEXT_PUBLIC_CONTACTS_API_URL`).
 
 ### Pre-deploy checklist
 
@@ -62,5 +63,5 @@ The contact form opens the visitor's email app via `mailto:`.
 
 - SEO: metadata, Open Graph, Twitter cards, Person JSON-LD in `<head>`
 - Dynamic sitemap, robots.txt, and web manifest
-- Contact form via email client
+- Contact form via Inovara contacts API
 - Static export for fast, lightweight hosting

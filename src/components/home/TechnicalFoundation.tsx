@@ -5,28 +5,31 @@ import TechTag from "@/components/ui/TechTag";
 const PILLARS = [
   {
     index: "01",
-    title: "Frontend",
-    description: "Interfaces that load fast, work for everyone, and match the design.",
-    skills: ["React", "Next.js", "TypeScript", "Tailwind CSS"],
+    title: "Company Building",
+    description:
+      "Founding, directing, and growing ventures — from brand and market focus to day-to-day leadership.",
+    skills: ["Venture Building", "Brand Direction", "Operations", "Team Leadership"],
   },
   {
     index: "02",
-    title: "Backend",
-    description: "APIs and databases in Laravel, structured to hold up as the product grows.",
-    skills: ["PHP Laravel", "MySQL", "REST APIs", "Auth & RBAC"],
+    title: "Product Leadership",
+    description:
+      "Turning business priorities into products that hold up under real customers and real operations.",
+    skills: ["Product Direction", "System Architecture", "Go-to-Market", "Delivery"],
   },
   {
     index: "03",
-    title: "Leadership",
-    description: "Architecture calls, code reviews, and keeping the team pointed at what ships.",
-    skills: ["System Design", "Design Systems", "Team Leadership", "Code Review"],
+    title: "Technical Depth",
+    description:
+      "Hands-on full-stack capability behind the companies and platforms Omar builds and operates.",
+    skills: ["React / Next.js", "Laravel", "TypeScript", "MySQL"],
   },
 ] as const;
 
 const CAPABILITIES = [
-  { label: "Full Stack Delivery", detail: "End-to-end ownership" },
-  { label: "Production Systems", detail: "SaaS · Commerce · Fintech" },
-  { label: "MENA Experience", detail: "Teams across the region" },
+  { label: "CEO & Founder", detail: "Inovara" },
+  { label: "Co-Founder", detail: "Oraixen" },
+  { label: "Entrepreneur", detail: "Cairo · MENA" },
 ] as const;
 
 export default function TechnicalFoundation() {
@@ -38,9 +41,9 @@ export default function TechnicalFoundation() {
       <div className="w-full">
         <RevealOnScroll>
           <SectionHeader
-            eyebrow="Engineering Depth"
-            title="Technical Foundation"
-            description="Frontend, backend, and team leadership. Built for products that actually ship."
+            eyebrow="Founder Edge"
+            title="How he leads"
+            description="Company building, product leadership, and the technical depth behind the ventures."
             index="04"
             titleId="technical-foundation-heading"
           />
@@ -53,7 +56,7 @@ export default function TechnicalFoundation() {
               delay={100 * (index + 1)}
               className={index === 2 ? "md:col-span-12" : "md:col-span-6"}
             >
-              <article className="stack-pillar group flex h-full flex-col border border-outline-variant bg-surface-container-low p-stack-lg transition-colors duration-300 hover:border-primary-container md:p-8">
+              <article className="stack-pillar group flex h-full flex-col border border-outline-variant/70 bg-surface-container-low p-stack-lg transition-all duration-500 md:p-8">
                 <div className="mb-stack-md flex items-start justify-between gap-4">
                   <div>
                     <span className="mb-3 block font-mono text-tech-tag uppercase tracking-widest text-primary/70">

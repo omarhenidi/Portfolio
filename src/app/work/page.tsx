@@ -27,7 +27,7 @@ export default function WorkPage() {
         <PageHeader
           eyebrow="Portfolio"
           title="Work"
-          description="Case studies and product work across SaaS, commerce, fintech, and education."
+          description="Companies he leads, brands under Inovara, and platforms delivered through Oraixen — ordered from ventures to product delivery."
         />
       </section>
 

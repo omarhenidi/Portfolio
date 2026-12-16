@@ -1,30 +1,15 @@
-/** Career start: ITShare internship (May 2021). Used for auto-incrementing years of experience. */
-export const CAREER_START_YEAR = 2021;
-export const CAREER_START_MONTH = 5;
-
-function getYearsExperience(referenceDate = new Date()): string {
-  let years = referenceDate.getFullYear() - CAREER_START_YEAR;
-  if (referenceDate.getMonth() + 1 < CAREER_START_MONTH) {
-    years -= 1;
-  }
-  return `${Math.max(years, 1)}+`;
-}
-
-const yearsExperience = getYearsExperience();
-
 export const SITE = {
   name: "Omar Henidi",
   nameAr: "عمر هنيدي",
-  title: "Technical Director & Full Stack Engineer",
-  heroTagline: "Building and leading scalable web products.",
-  yearsExperience,
+  title: "CEO & Founder · Entrepreneur",
+  heroTagline: "CEO & Founder of Inovara · Co-Founder of Oraixen",
   seoDescription:
-    "Portfolio of Omar Henidi (عمر هنيدي), Technical Director and Full Stack Engineer in Cairo, Egypt. Projects, work history, and links to LinkedIn, GitHub, Instagram, and X.",
+    "Omar Henidi (عمر هنيدي) — CEO & Founder of Inovara and Co-Founder of Oraixen. Entrepreneur building brands and technology companies from Cairo, Egypt.",
   url: process.env.NEXT_PUBLIC_SITE_URL ?? "https://omarhenidi.com",
   email: "omarhenidi@gmail.com",
   phone: "+201004753538",
   location: "Cairo, Egypt",
-  availability: "Open for new projects, H2 2026",
+  availability: "Building companies from Cairo",
   socialUsername: "omarhenidi",
   alternateNames: ["عمر هنيدي", "Omar Henidi", "عمر هنيدى"] as const,
   personSameAs: [
@@ -32,6 +17,8 @@ export const SITE = {
     "https://www.instagram.com/omarhenidi",
     "https://x.com/omarhenidi",
     "https://github.com/omarhenidi",
+    "https://inovara.net/",
+    "https://oraixen.com/",
   ],
   resumeUrl: "https://www.linkedin.com/in/omarhenidi",
   image: "/images/portrait.jpg",
@@ -45,11 +32,11 @@ export const SITE = {
 } as const;
 
 export const PAGE_COPY = {
-  aboutDescription: `${SITE.name} (${SITE.nameAr}), ${SITE.title} in ${SITE.location}. Full stack product work, technical strategy, and team leadership across the MENA region.`,
-  workDescription: `Selected projects by ${SITE.name} (${SITE.nameAr}): SaaS, e-commerce, fintech, and EdTech work as ${SITE.title}.`,
-  contactDescription: `Get in touch with ${SITE.name} (${SITE.nameAr}), ${SITE.title}, for projects in Cairo and worldwide.`,
+  aboutDescription: `${SITE.name} (${SITE.nameAr}) — CEO & Founder of Inovara, Co-Founder of Oraixen, and entrepreneur based in ${SITE.location}. Building brands and technology companies across e-commerce, SaaS, and operations.`,
+  workDescription: `Work by ${SITE.name} (${SITE.nameAr}) — Inovara and Oraixen companies, portfolio brands, and platforms across SaaS, e-commerce, healthcare, fintech, and industrial markets.`,
+  contactDescription: `Connect with ${SITE.name} (${SITE.nameAr}), CEO & Founder of Inovara and Co-Founder of Oraixen, based in ${SITE.location}.`,
   contactIntro:
-    "Working on something and need technical leadership or hands-on full stack engineering? I'm open to new projects. Send a message and tell me what you're building.",
+    "Want to reach Omar — about Inovara, Oraixen, or a venture conversation? Send a message.",
 } as const;
 
 export const SOCIAL_LINKS = [
@@ -60,8 +47,8 @@ export const SOCIAL_LINKS = [
 ] as const;
 
 export const NAV_LINKS = [
-  { label: "Work", href: "/work" },
   { label: "About", href: "/about" },
+  { label: "Work", href: "/work" },
   { label: "Contact", href: "/contact" },
 ] as const;
 
@@ -71,7 +58,7 @@ export const MENU_LINKS: {
   external?: boolean;
 }[] = [
   ...NAV_LINKS,
-  { label: "Resume", href: SITE.resumeUrl, external: true },
+  { label: "LinkedIn", href: SITE.resumeUrl, external: true },
 ];
 
 export const WORK_FILTERS = [
@@ -81,6 +68,7 @@ export const WORK_FILTERS = [
   "Fintech",
   "EdTech",
   "Healthcare",
+  "Entertainment",
   "Industrial",
 ] as const;
 

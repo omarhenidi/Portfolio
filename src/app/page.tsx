@@ -17,8 +17,8 @@ export default function HomePage() {
   return (
     <main>
       <Hero />
-      <WorkSection />
       <PhilosophySection />
+      <WorkSection />
       <TechnicalFoundation />
       <Footer variant="home" />
     </main>

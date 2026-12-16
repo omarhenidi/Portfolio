@@ -2,43 +2,57 @@ import Link from "next/link";
 import Icon from "@/components/ui/Icon";
 import RevealOnScroll from "@/components/ui/RevealOnScroll";
 import SectionHeader from "@/components/ui/SectionHeader";
-import { SITE } from "@/lib/constants";
 
 export default function PhilosophySection() {
   return (
     <section
-      className="border-y border-outline-variant bg-surface-container-low px-6 py-section-padding-mobile md:px-margin-desktop md:py-section-padding-desktop"
+      id="venture"
+      className="scroll-mt-20 border-y border-outline-variant/70 bg-surface-container-low/90 px-6 py-section-padding-mobile md:scroll-mt-24 md:px-margin-desktop md:py-section-padding-desktop"
       aria-labelledby="philosophy-heading"
     >
       <div className="w-full">
         <RevealOnScroll>
           <SectionHeader
-            eyebrow="Approach"
-            title="How I work"
-            index="03"
+            eyebrow="Entrepreneurship"
+            title="Building companies"
+            index="02"
             titleId="philosophy-heading"
           />
         </RevealOnScroll>
 
         <RevealOnScroll delay={100}>
-          <p className="mb-stack-lg max-w-4xl font-display text-[clamp(1.5rem,3vw,2.5rem)] leading-snug tracking-tight text-on-surface">
-            I care about software that holds up: clear to use, solid under the hood, and easy to
-            extend as the product grows.
+          <p className="mb-stack-lg max-w-4xl font-display text-[clamp(1.65rem,3.2vw,2.75rem)] leading-[1.2] tracking-tight text-on-surface">
+            Build brands that last. Lead products that stay strong when traction hits.
           </p>
         </RevealOnScroll>
 
         <RevealOnScroll delay={200}>
           <div className="grid grid-cols-12 gap-gutter">
             <p className="col-span-12 font-body text-body-lg leading-relaxed text-on-surface-variant md:col-span-8">
-              For the past {SITE.yearsExperience} years I&apos;ve worked where engineering meets
-              design, leading full stack teams and products for startups and larger organizations.
-              I like clean
-              layouts, readable code, and products that feel considered without getting in the
-              way.
+              As CEO &amp; Founder of{" "}
+              <a
+                href="https://inovara.net/"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="text-on-surface underline decoration-outline-variant/50 underline-offset-4 transition-colors hover:text-primary hover:decoration-primary"
+              >
+                Inovara
+              </a>{" "}
+              and Co-Founder of{" "}
+              <a
+                href="https://oraixen.com/"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="text-on-surface underline decoration-outline-variant/50 underline-offset-4 transition-colors hover:text-primary hover:decoration-primary"
+              >
+                Oraixen
+              </a>
+              , Omar builds and operates companies — connecting brand strategy, product decisions,
+              and execution so the business can scale.
             </p>
             <div className="col-span-12 flex items-end md:col-span-4 md:justify-end">
               <Link href="/about" className="section-cta-link group inline-flex items-center gap-3">
-                More about my approach
+                More about Omar
                 <Icon
                   name="arrow_forward"
                   size={18}

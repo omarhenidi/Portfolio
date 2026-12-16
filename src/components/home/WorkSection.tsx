@@ -15,10 +15,10 @@ export default function WorkSection() {
       <div className="w-full">
         <RevealOnScroll>
           <SectionHeader
-            eyebrow="Selected Work"
-            title="Case Studies"
-            description="A few projects I&apos;ve shipped recently."
-            index="02"
+            eyebrow="Portfolio"
+            title="Built & led"
+            description="Companies Omar founded and co-founded, plus platforms that define the portfolio."
+            index="03"
             titleId="work-heading"
           />
         </RevealOnScroll>
@@ -26,13 +26,13 @@ export default function WorkSection() {
         <div className="grid grid-cols-1 gap-gutter md:grid-cols-2">
           {featuredProjects.map((project, index) => (
             <RevealOnScroll key={project.slug} delay={100 * (index + 1)}>
-              <ProjectCard project={project} variant="bento" />
+              <ProjectCard project={project} />
             </RevealOnScroll>
           ))}
         </div>
 
         <RevealOnScroll delay={500}>
-          <div className="mt-stack-xl flex justify-end border-t border-outline-variant/30 pt-stack-lg">
+          <div className="mt-stack-xl flex justify-end border-t border-outline-variant/50 pt-stack-lg">
             <Link href="/work" className="section-cta-link group inline-flex items-center gap-3">
               View all projects
               <Icon

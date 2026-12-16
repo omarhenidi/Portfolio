@@ -7,9 +7,8 @@
   },
   "scripts": {
     "clean": "rm -rf .next out",
-    "dev": "node scripts/ensure-dev-cache.mjs && next dev --turbopack",
-    "build": "node scripts/build-static.mjs",
-    "build:quick": "next build",
+    "dev": "next dev --turbopack",
+    "build": "next build",
     "lint": "next lint"
   },
   "dependencies": {
@@ -20,7 +19,8 @@
     "lucide-react": "^1.17.0",
     "next": "^15.3.3",
     "react": "^19.1.0",
-    "react-dom": "^19.1.0"
+    "react-dom": "^19.1.0",
+    "react-phone-number-input": "^3.4.18"
   },
   "devDependencies": {
     "@eslint/eslintrc": "^3.3.1",

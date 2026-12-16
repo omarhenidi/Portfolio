@@ -17,7 +17,7 @@ export default function ContactPage() {
       <section className="page-intro">
         <div className="w-full">
           <PageHeader
-            eyebrow="Reach out"
+            eyebrow="Connect"
             title="Contact"
             description={PAGE_COPY.contactIntro}
           />
@@ -33,49 +33,49 @@ export default function ContactPage() {
           </div>
 
           <div className="col-span-12 flex flex-col gap-stack-xl lg:col-span-5">
-            <div className="inline-flex w-fit items-center gap-2 rounded-full border border-tertiary/30 bg-tertiary/5 px-4 py-2">
+            <div className="inline-flex w-fit items-center gap-2 border border-tertiary/30 bg-tertiary/5 px-4 py-2">
               <span className="h-2 w-2 animate-pulse rounded-full bg-tertiary" />
-              <span className="font-mono text-tech-tag uppercase text-tertiary">
+              <span className="font-mono text-tech-tag uppercase tracking-[0.08em] text-tertiary">
                 {SITE.availability}
               </span>
             </div>
 
             <div className="space-y-8">
               <div>
-                <h2 className="mb-2 font-ui text-ui-label uppercase tracking-widest text-on-surface-variant/70">
+                <h2 className="mb-2 font-ui text-ui-label uppercase tracking-[0.16em] text-on-surface-variant/70">
                   Email
                 </h2>
                 <a
                   href={`mailto:${SITE.email}`}
-                  className="font-display text-headline-md text-on-surface transition-colors hover:text-primary"
+                  className="font-display text-headline-md tracking-tight text-on-surface transition-colors hover:text-primary"
                 >
                   {SITE.email}
                 </a>
               </div>
               <div>
-                <h2 className="mb-2 font-ui text-ui-label uppercase tracking-widest text-on-surface-variant/70">
+                <h2 className="mb-2 font-ui text-ui-label uppercase tracking-[0.16em] text-on-surface-variant/70">
                   Phone
                 </h2>
                 <a
                   href={`tel:${SITE.phone.replace(/\D/g, "")}`}
-                  className="font-display text-headline-md text-on-surface transition-colors hover:text-primary"
+                  className="font-display text-headline-md tracking-tight text-on-surface transition-colors hover:text-primary"
                 >
                   {SITE.phone}
                 </a>
               </div>
               <div>
-                <h2 className="mb-2 font-ui text-ui-label uppercase tracking-widest text-on-surface-variant/70">
+                <h2 className="mb-2 font-ui text-ui-label uppercase tracking-[0.16em] text-on-surface-variant/70">
                   Location
                 </h2>
-                <p className="font-display text-headline-md text-on-surface">{SITE.location}</p>
+                <p className="font-display text-headline-md tracking-tight text-on-surface">{SITE.location}</p>
                 <p className="mt-2 font-body text-body-md text-on-surface-variant">
-                  Based in Cairo. Open to remote work and projects outside Egypt.
+                  Based in Cairo, Egypt.
                 </p>
               </div>
             </div>
 
             <div>
-              <h2 className="mb-6 font-ui text-ui-label uppercase tracking-widest text-on-surface-variant/70">
+              <h2 className="mb-6 font-ui text-ui-label uppercase tracking-[0.16em] text-on-surface-variant/70">
                 Find me online
               </h2>
               <div className="flex flex-wrap gap-3">
@@ -86,7 +86,7 @@ export default function ContactPage() {
                     target="_blank"
                     rel="me noopener noreferrer"
                     title={`${SITE.name} (${SITE.nameAr}) on ${label}`}
-                    className="surface-card px-6 py-3 font-ui text-ui-label uppercase text-on-surface transition-colors hover:text-primary"
+                    className="surface-card px-5 py-3 font-ui text-ui-label uppercase tracking-[0.12em] text-on-surface transition-colors hover:text-primary"
                   >
                     {label}
                   </a>
